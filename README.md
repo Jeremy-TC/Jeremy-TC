@@ -1,6 +1,12 @@
-## Hi there 👋
+## Hi, I'm Jeremy 👋
 
-Let me briefly introduce myself：
+Software engineer at **TikTok** (Commercialization), based in Hangzhou.
+Frontend by trade, now moving into **Go full-stack** and building **AI-powered** apps.
 
-- 🔭 I’m currently working on Alibaba, and focusing on performance optimization of web pages.
-- 🌱 I’m currently learning Solidity，welcome to communicate with me.
+- 🧑‍💻 Now: TikTok, frontend → Golang full-stack
+- 🕰️ Before: Alibaba · Kuaishou · bilibili · Xiaomi
+- 🛠️ Stack: React · TypeScript · Mini Programs · Node.js / NestJS · Go
+- 🤖 Exploring: LLM apps & AI agents
+- 🌱 Learning: Go backend & system design
+
+📫 lzc1617479219@gmail.com
